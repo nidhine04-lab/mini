@@ -12,10 +12,12 @@ const Login = ({ onLogin }) => {
         e.preventDefault();
         setError('');
         try {
+            // This is the real call to the backend server
             const res = await axios.post('/auth/login', { email, password });
             onLogin(res.data.token);
             navigate('/products');
         } catch (err) {
+            // The backend returns a status code like 401 on failure
             setError(err.response?.data?.message || 'Login failed');
         }
     };
