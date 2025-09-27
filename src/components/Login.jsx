@@ -18,7 +18,7 @@ const Login = ({ onLogin }) => {
             navigate('/products');
         } catch (err) {
             // The backend returns a status code like 401 on failure
-            setError(err.response?.data?.message || 'Login failed');
+            setError(err.response?.data?.message || 'Login failedd');
         }
     };
 

@@ -79,6 +79,7 @@ const Dashboard = () => {
                     <h3>Products per Category</h3>
                     <Pie data={chartData} />
                 </div>
+                
             )}
         </div>
     );
